@@ -29,7 +29,7 @@ Let's see now all the informations that are part of a Region.
 
 **commands**: The list of commands that cannot be done while inside the region
 
-**flags**:Flags are used to specify the Region properties. There are different types of flags and you can see the full list of them and their meant in the [Flags page](https://github.com/JimiIT92/UniverseGuard/wiki/Flags).
+**flags**: Flags are used to specify the Region properties. There are different types of flags and you can see the full list of them and their meant in the [Flags page](https://github.com/JimiIT92/UniverseGuard/wiki/Flags).
 
 ***
 
