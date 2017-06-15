@@ -32,4 +32,4 @@ _**Universe Guard for Minecraft 1.12**_: Coming soon
 
 ***
 
-If you want to know more details about how the plugin works than check the sections of this wiki
+If you want to know more details about how the plugin works than check the sections of this wiki, or you can go to the [Region page](https://github.com/JimiIT92/UniverseGuard/wiki/Region) to start learning how to create a Region
