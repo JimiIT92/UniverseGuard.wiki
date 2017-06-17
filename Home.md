@@ -24,11 +24,8 @@ Of course the intent is to don't miscredit the work of other developers, this is
 
 You can download Universe Guard for absolutely no cost by following this link. If you paid to download this plugin than you got cheated.
 
-_**Universe Guard for Minecraft 1.10.2**_: http://adf.ly/1myHjo
+_**Universe Guard is available for Minecraft 1.10.2, 1.11.2 and 1.12 here**_: [http://adf.ly/1mzo7I](http://adf.ly/1mzo7I)
 
-_**Universe Guard for Minecraft 1.11.2**_: http://adf.ly/1myHl8
-
-_**Universe Guard for Minecraft 1.12**_: Coming soon
 
 ***
 
