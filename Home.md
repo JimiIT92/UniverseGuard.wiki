@@ -28,4 +28,6 @@ _**Universe Guard is available for Minecraft 1.10.2, 1.11.2 and 1.12 here**_: [h
 
 ***
 
-But how the plugin works than check the sections of this wiki, or you can go to the [Region page](https://github.com/JimiIT92/UniverseGuard/wiki/Region) to start learning how to create a Region
+If you want to know when a new release is available than follow this project on the dedicated [Sponge Ore Page](https://ore.spongepowered.org/Francesco_Jimi/Universe-Guard)
+
+If you want to know more about this plugin than check the pages of this wiki, or you can go to the [Region page](https://github.com/JimiIT92/UniverseGuard/wiki/Region) to start learning how to create a Region
